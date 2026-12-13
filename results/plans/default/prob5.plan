@@ -1,0 +1,19 @@
+;; prob5_default
+;; h(I):            24.0
+;; Expanded Nodes:  95
+;; Elapsed Time:    49.0
+;; Metric (Search): 55.0
+;; Plan-Length:     61
+
+0: (begin-drive tr1 pf1 th1)
+0: -----waiting---- [4.0]
+4.0: (begin-drive tr1 th1 th2)
+4.0: -----waiting---- [20.0]
+20.0: (begin-drive tr1 th2 qf2)
+20.0: -----waiting---- [24.0]
+24.0: (begin-board tr1 qf2 st2)
+24.0: -----waiting---- [29.0]
+29.0: (begin-drive tr1 qf2 th2)
+29.0: -----waiting---- [33.0]
+33.0: (begin-drive tr1 th2 pf3)
+33.0: -----waiting---- [49.0]

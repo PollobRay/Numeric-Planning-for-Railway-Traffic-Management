@@ -1,0 +1,13 @@
+;; probd2_hadd
+;; h(I):            10.0
+;; Expanded Nodes:  238
+;; Elapsed Time:    24.0
+;; Metric (Search): 27.0
+;; Plan-Length:     30
+
+0: (begin-clear-track pf2 th1)
+0: -----waiting---- [16.0]
+16.0: (begin-drive tr1 pf1 th1)
+16.0: -----waiting---- [20.0]
+20.0: (begin-drive tr1 th1 pf2)
+20.0: -----waiting---- [24.0]

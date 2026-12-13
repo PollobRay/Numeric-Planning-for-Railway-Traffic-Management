@@ -1,0 +1,11 @@
+;; probd1_hmax
+;; h(I):            4.0
+;; Expanded Nodes:  99
+;; Elapsed Time:    6.0
+;; Metric (Search): 8.0
+;; Plan-Length:     10
+
+0: (begin-drive tr1 pf1 th1)
+0: -----waiting---- [2.0]
+2.0: (begin-drive tr1 th1 pf2)
+2.0: -----waiting---- [6.0]

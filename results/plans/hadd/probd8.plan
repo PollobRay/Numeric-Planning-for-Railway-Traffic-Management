@@ -1,0 +1,24 @@
+;; probd8_hadd
+;; h(I):            90.0
+;; Expanded Nodes:  1892
+;; Elapsed Time:    59.0
+;; Metric (Search): 68.0
+;; Plan-Length:     77
+
+0: (begin-clear-track qf2 th1)
+0: (begin-drive tr2 qf1 th1)
+0: -----waiting---- [15.0]
+15.0: (begin-drive tr2 th1 qf2)
+15.0: -----waiting---- [31.0]
+31.0: (begin-board tr2 qf2 st2)
+31.0: -----waiting---- [34.0]
+34.0: (begin-drive tr2 qf2 qf3)
+34.0: -----waiting---- [46.0]
+46.0: (begin-unblock-train tr1)
+46.0: -----waiting---- [51.0]
+51.0: (begin-drive tr1 pf1 th2)
+51.0: -----waiting---- [55.0]
+55.0: (begin-board tr1 th2 st2)
+55.0: -----waiting---- [57.0]
+57.0: (begin-drive tr1 th2 pf3)
+57.0: -----waiting---- [59.0]

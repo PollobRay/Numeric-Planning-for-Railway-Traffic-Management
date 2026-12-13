@@ -1,0 +1,22 @@
+;; probd7_hmax
+;; h(I):            4.0
+;; Expanded Nodes:  296839
+;; Elapsed Time:    24.0
+;; Metric (Search): 32.0
+;; Plan-Length:     40
+
+0: (begin-drive tr2 qf1 th2)
+0: -----waiting---- [8.0]
+8.0: (begin-board tr2 th2 st2)
+8.0: -----waiting---- [9.0]
+9.0: (begin-drive tr1 pf1 th1)
+9.0: -----waiting---- [10.0]
+10.0: (begin-drive tr1 th1 pf2)
+10.0: -----waiting---- [14.0]
+14.0: (begin-drive tr2 th2 qf3)
+14.0: (begin-board tr1 pf2 st2)
+14.0: -----waiting---- [20.0]
+20.0: (begin-drive tr1 pf2 th2)
+20.0: -----waiting---- [21.0]
+21.0: (begin-drive tr1 th2 pf3)
+21.0: -----waiting---- [24.0]

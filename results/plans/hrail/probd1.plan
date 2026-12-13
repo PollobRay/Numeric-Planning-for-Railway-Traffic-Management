@@ -1,0 +1,11 @@
+;; probd1_hrail
+;; h(I):            8.0
+;; Expanded Nodes:  9
+;; Elapsed Time:    6.0
+;; Metric (Search): 8.0
+;; Plan-Length:     10
+
+0: (begin-drive tr1 pf1 th2)
+0: -----waiting---- [4.0]
+4.0: (begin-drive tr1 th2 pf2)
+4.0: -----waiting---- [6.0]

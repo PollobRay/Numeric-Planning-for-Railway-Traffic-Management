@@ -1,0 +1,57 @@
+;; prob29_hrail
+;; h(I):            91.0
+;; Expanded Nodes:  1214
+;; Elapsed Time:    91.0
+;; Metric (Search): 136.0
+;; Plan-Length:     167
+
+0: (begin-drive tr4 qf2 th3)
+0: (begin-drive tr2 qf1 th2)
+0: (begin-drive tr5 pf3 th4)
+0: -----waiting---- [4.0]
+4.0: (begin-board tr4 th3 st3)
+4.0: -----waiting---- [6.0]
+6.0: (begin-drive tr4 th3 qf4)
+6.0: -----waiting---- [10.0]
+10.0: (begin-drive tr4 qf4 pf5)
+10.0: (begin-drive tr3 pf2 th3)
+10.0: -----waiting---- [13.0]
+13.0: (begin-drive tr2 th2 qf3)
+13.0: -----waiting---- [15.0]
+15.0: (begin-drive tr5 th4 qf5)
+15.0: -----waiting---- [17.0]
+17.0: (begin-board tr2 qf3 st3)
+17.0: (begin-drive tr1 pf1 th2)
+17.0: -----waiting---- [31.0]
+31.0: (begin-drive tr5 qf5 th6)
+31.0: (begin-drive tr2 qf3 pf4)
+31.0: (begin-drive tr3 th3 qf4)
+31.0: -----waiting---- [33.0]
+33.0: (begin-drive tr1 th2 pf3)
+33.0: -----waiting---- [39.0]
+39.0: (begin-drive tr2 pf4 th5)
+39.0: (begin-drive tr4 pf5 qf6)
+39.0: -----waiting---- [41.0]
+41.0: (begin-drive tr1 pf3 th4)
+41.0: -----waiting---- [47.0]
+47.0: (begin-board tr5 th6 st6)
+47.0: -----waiting---- [49.0]
+49.0: (begin-drive tr4 qf6 qf7)
+49.0: (begin-board tr1 th4 st4)
+49.0: -----waiting---- [52.0]
+52.0: (begin-drive tr5 th6 th7)
+52.0: (begin-drive tr2 th5 qf5)
+52.0: -----waiting---- [54.0]
+54.0: (begin-drive tr3 qf4 th5)
+54.0: -----waiting---- [62.0]
+62.0: (begin-drive tr2 qf5 qf6)
+62.0: (begin-board tr3 th5 st5)
+62.0: -----waiting---- [65.0]
+65.0: (begin-drive tr5 th7 pf8)
+65.0: (begin-drive tr3 th5 th6)
+65.0: -----waiting---- [81.0]
+81.0: (begin-drive tr3 th6 pf7)
+81.0: (begin-drive tr1 th4 th5)
+81.0: -----waiting---- [89.0]
+89.0: (begin-drive tr1 th5 pf6)
+89.0: -----waiting---- [105.0]

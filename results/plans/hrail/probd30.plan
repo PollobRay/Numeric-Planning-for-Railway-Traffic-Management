@@ -1,0 +1,79 @@
+;; probd30_hrail
+;; h(I):            122.0
+;; Expanded Nodes:  2845
+;; Elapsed Time:    93.0
+;; Metric (Search): 144.0
+;; Plan-Length:     191
+
+0: (begin-drive tr6 qf3 th4)
+0: -----waiting---- [12.0]
+12.0: (begin-drive tr6 th4 qf5)
+12.0: -----waiting---- [28.0]
+28.0: (begin-board tr6 qf5 st5)
+28.0: (begin-unblock-train tr1)
+28.0: (begin-drive tr5 pf3 qf4)
+28.0: (begin-unblock-train tr3)
+28.0: (begin-unblock-train tr2)
+28.0: (begin-unblock-train tr4)
+28.0: -----waiting---- [32.0]
+32.0: (begin-drive tr6 qf5 th6)
+32.0: -----waiting---- [38.0]
+38.0: (begin-board tr5 qf4 st4)
+38.0: (begin-drive tr4 qf2 th3)
+38.0: (begin-drive tr2 qf1 th2)
+38.0: (begin-drive tr3 pf2 pf3)
+38.0: -----waiting---- [40.0]
+40.0: (begin-drive tr2 th2 qf3)
+40.0: -----waiting---- [41.0]
+41.0: (begin-drive tr3 pf3 th4)
+41.0: -----waiting---- [42.0]
+42.0: (begin-drive tr4 th3 pf4)
+42.0: (begin-drive tr1 pf1 th2)
+42.0: -----waiting---- [46.0]
+46.0: (begin-drive tr3 th4 qf5)
+46.0: (begin-drive tr6 th6 qf7)
+46.0: (begin-drive tr5 qf4 th5)
+46.0: (begin-board tr2 qf3 st3)
+46.0: -----waiting---- [48.0]
+48.0: (begin-drive tr1 th2 th3)
+48.0: -----waiting---- [52.0]
+52.0: (begin-drive tr3 qf5 qf6)
+52.0: (begin-drive tr1 th3 th4)
+52.0: -----waiting---- [55.0]
+55.0: (begin-drive tr5 th5 pf6)
+55.0: (begin-drive tr2 qf3 qf4)
+55.0: -----waiting---- [56.0]
+56.0: (begin-board tr3 qf6 st6)
+56.0: -----waiting---- [58.0]
+58.0: (begin-drive tr1 th4 qf5)
+58.0: -----waiting---- [59.0]
+59.0: (begin-drive tr2 qf4 pf5)
+59.0: -----waiting---- [61.0]
+61.0: (begin-drive tr3 qf6 th7)
+61.0: (begin-drive tr4 pf4 th5)
+61.0: -----waiting---- [69.0]
+69.0: (begin-drive tr1 qf5 th6)
+69.0: (begin-drive tr3 th7 pf8)
+69.0: (begin-drive tr6 qf7 th8)
+69.0: (begin-drive tr4 th5 qf6)
+69.0: -----waiting---- [73.0]
+73.0: (begin-drive tr5 pf6 th7)
+73.0: -----waiting---- [75.0]
+75.0: (begin-board tr1 th6 st6)
+75.0: (begin-board tr4 qf6 st6)
+75.0: -----waiting---- [77.0]
+77.0: (begin-drive tr1 th6 pf7)
+77.0: (begin-drive tr6 th8 qf9)
+77.0: -----waiting---- [81.0]
+81.0: (begin-drive tr2 pf5 pf6)
+81.0: (begin-drive tr5 th7 qf7)
+81.0: -----waiting---- [83.0]
+83.0: (begin-drive tr4 qf6 th7)
+83.0: -----waiting---- [88.0]
+88.0: (begin-drive tr5 qf7 th8)
+88.0: -----waiting---- [91.0]
+91.0: (begin-drive tr4 th7 qf8)
+91.0: -----waiting---- [92.0]
+92.0: (begin-drive tr5 th8 pf9)
+92.0: (begin-drive tr2 pf6 qf7)
+92.0: -----waiting---- [97.0]

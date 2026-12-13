@@ -1,0 +1,27 @@
+;; prob18_hrail
+;; h(I):            53.0
+;; Expanded Nodes:  480
+;; Elapsed Time:    49.0
+;; Metric (Search): 62.0
+;; Plan-Length:     75
+
+0: (begin-drive tr1 pf1 th2)
+0: (begin-drive tr2 qf1 qf2)
+0: (begin-drive tr3 pf2 th3)
+0: -----waiting---- [8.0]
+8.0: (begin-drive tr2 qf2 qf3)
+8.0: (begin-board tr1 th2 st2)
+8.0: (begin-board tr3 th3 st3)
+8.0: -----waiting---- [13.0]
+13.0: (begin-drive tr3 th3 th4)
+13.0: -----waiting---- [25.0]
+25.0: (begin-drive tr3 th4 pf5)
+25.0: (begin-drive tr1 th2 th3)
+25.0: -----waiting---- [33.0]
+33.0: (begin-drive tr1 th3 pf4)
+33.0: (begin-board tr2 qf3 st3)
+33.0: -----waiting---- [41.0]
+41.0: (begin-drive tr2 qf3 th4)
+41.0: -----waiting---- [47.0]
+47.0: (begin-drive tr2 th4 qf4)
+47.0: -----waiting---- [49.0]

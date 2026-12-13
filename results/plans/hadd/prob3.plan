@@ -1,0 +1,11 @@
+;; prob3_hadd
+;; h(I):            10.0
+;; Expanded Nodes:  8
+;; Elapsed Time:    5.0
+;; Metric (Search): 7.0
+;; Plan-Length:     9
+
+0: (begin-drive tr1 pf1 th1)
+0: -----waiting---- [1.0]
+1.0: (begin-drive tr1 th1 pf2)
+1.0: -----waiting---- [5.0]

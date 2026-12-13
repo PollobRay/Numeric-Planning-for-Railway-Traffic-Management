@@ -1,0 +1,31 @@
+;; prob9_default
+;; h(I):            48.0
+;; Expanded Nodes:  22758
+;; Elapsed Time:    78.0
+;; Metric (Search): 90.0
+;; Plan-Length:     101
+
+0: (begin-drive tr1 pf1 th2)
+0: -----waiting---- [6.0]
+6.0: (begin-board tr1 th2 st2)
+6.0: -----waiting---- [8.0]
+8.0: (begin-drive tr1 th2 pf3)
+8.0: -----waiting---- [16.0]
+16.0: (begin-drive tr1 pf3 pf2)
+16.0: -----waiting---- [25.0]
+25.0: (begin-drive tr2 qf1 th2)
+25.0: -----waiting---- [37.0]
+37.0: (begin-drive tr1 pf2 pf3)
+37.0: -----waiting---- [47.0]
+47.0: (begin-board tr2 th2 st2)
+47.0: -----waiting---- [49.0]
+49.0: (begin-drive tr1 pf3 pf2)
+49.0: -----waiting---- [51.0]
+51.0: (begin-drive tr2 th2 qf3)
+51.0: -----waiting---- [67.0]
+67.0: (begin-drive tr2 qf3 qf2)
+67.0: -----waiting---- [68.0]
+68.0: (begin-drive tr1 pf2 th2)
+68.0: -----waiting---- [70.0]
+70.0: (begin-drive tr1 th2 pf3)
+70.0: -----waiting---- [78.0]
